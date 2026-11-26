@@ -2422,9 +2422,21 @@
           </element>
           <element name="rendition">
             <attribute name="xml:id">
+              <value>broken_underlined</value>
+            </attribute>
+            <value>text-decoration: underline; text-decoration-style: dashed;</value>
+          </element>
+          <element name="rendition">
+            <attribute name="xml:id">
               <value>center</value>
             </attribute>
             <value>text-align: center;</value>
+          </element>
+          <element name="rendition">
+            <attribute name="xml:id">
+              <value>double_underlined</value>
+            </attribute>
+            <value>text-decoration-line: underline; text-decoration-style: double;</value>
           </element>
           <element name="rendition">
             <attribute name="xml:id">
@@ -2440,6 +2452,12 @@
           </element>
           <element name="rendition">
             <attribute name="xml:id">
+              <value>initial</value>
+            </attribute>
+            <value>font-size: 2em;</value>
+          </element>
+          <element name="rendition">
+            <attribute name="xml:id">
               <value>italic</value>
             </attribute>
             <value>font-style: italic;</value>
@@ -2449,6 +2467,12 @@
               <value>left</value>
             </attribute>
             <value>text-align: left;</value>
+          </element>
+          <element name="rendition">
+            <attribute name="xml:id">
+              <value>overlined</value>
+            </attribute>
+            <value>text-decoration: overline;</value>
           </element>
           <element name="rendition">
             <attribute name="xml:id">
@@ -2467,6 +2491,12 @@
               <value>spaced</value>
             </attribute>
             <value>letter-spacing: 0.3em;</value>
+          </element>
+          <element name="rendition">
+            <attribute name="xml:id">
+              <value>subscript</value>
+            </attribute>
+            <value>vertical-align: sub;</value>
           </element>
           <element name="rendition">
             <attribute name="xml:id">
@@ -2510,15 +2540,20 @@
                 <a:documentation>Antiqua font in Fraktur</a:documentation>
                 <value>#block</value>
                 <a:documentation>Element is displayed as a block</a:documentation>
+                <value>#broken_underlined</value>
                 <value>#center</value>
                 <a:documentation>Centered text</a:documentation>
+                <value>#double_underlined</value>
                 <value>#fraktur</value>
                 <value>#indent</value>
+                <value>#initial</value>
                 <value>#italic</value>
                 <value>#left</value>
+                <value>#overlined</value>
                 <value>#right</value>
                 <value>#smallcaps</value>
                 <value>#spaced</value>
+                <value>#subscript</value>
                 <value>#superscript</value>
                 <value>#underlined</value>
                 <data type="string">
